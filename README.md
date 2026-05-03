@@ -1,45 +1,42 @@
-## Hi there 👋, I'm Muhammad Rajman  
-
-### 🚀 Web Developer | 🌱 Continuous Learner | 🛠️ Builder
-
-Saya adalah seorang **Web Developer** yang berfokus pada pengembangan aplikasi web menggunakan  
-**Laravel**, **PHP**, serta modern CSS framework seperti **Tailwind CSS**.  
-Saya senang membangun project nyata, mengelolanya di GitHub, dan terus belajar teknologi baru untuk meningkatkan skill sebagai developer.
+# 👨‍💻 Muhammad Rajman
+**Full-stack Developer** | *Crafting High-Performance Web Applications*
 
 ---
 
-### 🧰 Tech Stack  
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### 🌐 Digital Engineering Overview
+Saya adalah seorang pengembang web yang memadukan kekuatan backend **Laravel** dengan estetika modern **Tailwind CSS** dan **React**. saya berfokus pada pembangunan sistem fungsional yang memiliki nilai bisnis tinggi, mulai dari manajemen stok hingga sistem pendukung keputusan yang kompleks.
 
 ---
 
-### 📊 GitHub Stats  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MuhammadRajman&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRajman&layout=compact&theme=tokyonight)
+### 🛠️ Technical Ecosystem
+
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **Backend & Logic** | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Frontend & UI** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38BDF8?style=flat-square&logo=tailwind-css&logoColor=white) ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Specialization** | *Decision Support Systems (AHP, WP, SMART), POS Systems, Web Security* |
 
 ---
 
-### 📝 About Me
-- 🔭 Fokus membangun project **Laravel (Monolith & CRUD Apps)**  
-- 🎨 Menggunakan **Tailwind CSS** untuk UI yang clean & responsive  
-- 🌱 Sedang mendalami **JavaScript & TypeScript**  
-- 🚀 Target: **Fullstack Web Developer**
-
-📫 Hubungi saya:  
-- 💼 [LinkedIn](#)  
-- 📸 [Instagram](#)  
-- ✉️ [Email](#)
+### 🚀 High-Impact Projects
+*   **CafePOS:** Transformasi manajemen inventaris dan transaksi kafe melalui integrasi sistem logistik dan laporan real-time.
+*   **SPK Kendaraan:** Optimalisasi penjadwalan kendaraan operasional menggunakan algoritma **Weighted Product (WP)**.
+*   **Security Research:** Implementasi sistem keamanan berlapis dengan **2FA (Google Authenticator)** dan audit kerentanan.
 
 ---
 
-### 🧠 Fun Fact
-> “Code, Learn, Improve — konsistensi kecil hari ini adalah skill besar di masa depan 💻🔥”
+
 
 ---
 
-⭐ Jangan lupa follow dan cek repository project saya!
+### 📬 Strategic Collaboration
+Saya terbuka untuk proyek pengembangan sistem custom atau kolaborasi teknis berskala besar.
+
+*   **Professional:** [LinkedIn Profile](https://linkedin.com/in/muhammad-rajman)
+*   **Direct Inquiries:** [muhammadrajman21@gmail.com](mailto:muhammadrajman21@gmail.com)
+*   **Portfolio:** *Check my repositories for live code samples*
+
+---
+
+### 🧠 Engineering Philosophy
+> "Membangun sistem bukan hanya soal baris kode, tapi soal bagaimana logika mempermudah kehidupan manusia."
