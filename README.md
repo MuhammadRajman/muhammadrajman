@@ -1,6 +1,6 @@
 <!-- Dynamic Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00f5d4&height=200&section=header&text=Muhammad%20Rajman&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Decision%20Support%20Systems%20%26%20Web%20Security&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=1f6feb&height=180&section=header&text=Muhammad%20Rajman&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
 
   <!-- Typing SVG -->
   <a href="https://github.com/muhammadrajman">
